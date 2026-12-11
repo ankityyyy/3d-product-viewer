@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:2000",
+  baseURL: "https://threed-product-viewer-dazm.onrender.com" || "http://localhost:2000",
   withCredentials: true,
 });
 
