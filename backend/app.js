@@ -15,7 +15,7 @@ import settingsRoutes from "./src/routes/settingsRoutes.js";
 
 
  dotenv.config();
-// const dbUrl = process.env.ATLASDB_URL;   
+ const dbUrl = process.env.ATLASDB_URL;   
 
 
 export const app = express();
@@ -23,7 +23,7 @@ export const app = express();
 /* ================= DB ================= */
 async function Main() {
   try {
-    await mongoose.connect("mongodb://localhost:27017/assig");
+    await mongoose.connect(dbUrl);
     console.log("MongoDB Connected");
   } catch (err) {
     console.log("MongoDB Error:", err);
