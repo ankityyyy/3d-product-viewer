@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Uploaded models (keep the folder itself)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
